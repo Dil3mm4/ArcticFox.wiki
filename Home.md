@@ -1,6 +1,11 @@
 ![](https://image.ibb.co/e06uWQ/128.jpg)
 
-Welcome to the ArcticFox wiki!
+_Welcome! добро пожаловать! Benvenuto! ترحيب! স্বাগত! Добредојдовте! Bine ai venit!_
+
+_Bienvenido! I mirëpritur!_
+_Welkom!   Willkommen!  !آپ کا استقبال ہے_
+_ласкаво просимо!  Accueil! καλωσόρισμα!_
+
 
 ##  Please select your language
 
