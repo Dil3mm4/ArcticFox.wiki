@@ -2,7 +2,7 @@
 
 ## Per iniziare
 
-1.    [Istruzioni per l'installazione](https://github.com/maelstrom2001/ArcticFox/wiki/Italian/Installazione);
+1.    [Istruzioni per l'installazione](https://github.com/Dil3mm4/ArcticFox/wiki/Installazione);
 
 ## Binari del Firmware e registri delle modifiche
 
