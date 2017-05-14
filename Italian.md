@@ -10,4 +10,4 @@
 
 ## Informazioni utili
 
-1.    [Safe mode](https://github.com/maelstrom2001/ArcticFox/wiki/Italian/Safe-mode);
+1.    [Safe mode](https://github.com/Dil3mm4/ArcticFox/wiki/Safe-Mode);
