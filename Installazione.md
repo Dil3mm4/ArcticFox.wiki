@@ -1,3 +1,5 @@
+![](https://image.ibb.co/e06uWQ/128.jpg)
+
 ## Requisiti
 
 Scarica l'ultima versione del firmware ArticFox e della NFE Toolbox;
