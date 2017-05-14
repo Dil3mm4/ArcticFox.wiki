@@ -5,4 +5,4 @@ Welcome to the ArcticFox wiki!
 ##  Please select your language
 
 1. [English](https://github.com/maelstrom2001/ArcticFox/wiki/English)
-2. [Italian](https://github.com/maelstrom2001/ArcticFox/wiki/Italian)
+2. [Italian](https://github.com/Dil3mm4/ArcticFox/wiki/Italian)
